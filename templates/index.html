@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multiple Disease Prediction</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f7ff;
+            text-align: center;
+        }
+
+        h1 {
+            background: #2d6cdf;
+            color: white;
+            padding: 15px;
+        }
+
+        form {
+            background: white;
+            margin: 20px auto;
+            padding: 15px;
+            width: 80%;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px #ccc;
+        }
+
+        input {
+            margin: 5px;
+            padding: 8px;
+            width: 180px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background: #2d6cdf;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+
+        h3 {
+            color: green;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Multiple Disease Prediction System</h1>
+
+<!-- DIABETES -->
+<h2>Diabetes</h2>
+<form action="/predict_diabetes" method="post">
+    <input name="pregnancies" placeholder="Pregnancies">
+    <input name="glucose" placeholder="Glucose">
+    <input name="bp" placeholder="BP">
+    <input name="skin" placeholder="Skin">
+    <input name="insulin" placeholder="Insulin">
+    <input name="bmi" placeholder="BMI">
+    <input name="dpf" placeholder="DPF">
+    <input name="age" placeholder="Age">
+    <br><br>
+    <button>Predict</button>
+</form>
+<h3>{{ diabetes_result }}</h3>
+
+<hr>
+
+<!-- HEART -->
+<h2>Heart Disease</h2>
+<form action="/predict_heart" method="post">
+    <input name="age" placeholder="Age">
+    <input name="sex" placeholder="Sex">
+    <input name="cp" placeholder="CP">
+    <input name="trestbps" placeholder="BP">
+    <input name="chol" placeholder="Cholesterol">
+    <input name="fbs" placeholder="FBS">
+    <input name="restecg" placeholder="ECG">
+    <input name="thalach" placeholder="Max HR">
+    <input name="exang" placeholder="Exercise">
+    <input name="oldpeak" placeholder="Oldpeak">
+    <input name="slope" placeholder="Slope">
+    <input name="ca" placeholder="CA">
+    <input name="thal" placeholder="Thal">
+    <br><br>
+    <button>Predict</button>
+</form>
+<h3>{{ heart_result }}</h3>
+
+<hr>
+
+<!-- PARKINSON -->
+<h2>Parkinson's</h2>
+<form action="/predict_parkinsons" method="post">
+
+    <input name="fo" placeholder="Fo">
+    <input name="fhi" placeholder="Fhi">
+    <input name="flo" placeholder="Flo">
+
+    <input name="jitter_percent" placeholder="Jitter%">
+    <input name="jitter_abs" placeholder="Jitter Abs">
+    <input name="rap" placeholder="RAP">
+    <input name="ppq" placeholder="PPQ">
+    <input name="ddp" placeholder="DDP">
+
+    <input name="shimmer" placeholder="Shimmer">
+    <input name="shimmer_db" placeholder="Shimmer dB">
+
+    <input name="apq3" placeholder="APQ3">
+    <input name="apq5" placeholder="APQ5">
+    <input name="apq" placeholder="APQ">
+    <input name="dda" placeholder="DDA">
+
+    <input name="nhr" placeholder="NHR">
+    <input name="hnr" placeholder="HNR">
+
+    <input name="rpde" placeholder="RPDE">
+    <input name="dfa" placeholder="DFA">
+    <input name="spread1" placeholder="Spread1">
+    <input name="spread2" placeholder="Spread2">
+    <input name="d2" placeholder="D2">
+    <input name="ppe" placeholder="PPE">
+
+    <br><br>
+    <button>Predict</button>
+</form>
+
+<h3>{{ parkinsons_result }}</h3>
+
+</body>
+</html>
